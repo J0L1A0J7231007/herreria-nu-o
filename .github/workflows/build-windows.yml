@@ -25,9 +25,9 @@ jobs:
 
       - name: Compilar HerreriaNuno.exe con logo embebido
         run: |
-          pyinstaller --noconfirm --onefile --windowed --clean ^
-            --name "HerreriaNuno" ^
-            --add-data "logo.png;." ^
+          pyinstaller --noconfirm --onefile --windowed --clean `
+            --name "HerreriaNuno" `
+            --add-data "logo.png;." `
             herreria_nuno.py
 
       - name: Subir artefacto EXE
